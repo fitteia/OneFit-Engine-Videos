@@ -2,6 +2,8 @@
 
 Videos about OneFit Engine: OFE-Go (the command line) and OFE-GUI (the browser interface).
 
+Created and maintained by Pedro Sebastião, with development assistance from Claude and Codex.
+
 The MP4 files are **release assets**, not files in this repository, so that cloning this repository, the OneFit-Engine-go repository or the packages built from it stays small. Each release carries every current video; the links below always point to the newest release.
 
 | Video | Length | Download | Captions and script |
